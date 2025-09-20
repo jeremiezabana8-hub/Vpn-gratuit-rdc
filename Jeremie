@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VPN Gratuits - Téléchargement de fichiers et configuration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="downloads.html">Téléchargements</a></li>
+                <li><a href="guide.html">Guide & FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Bienvenue sur VPN Gratuits</h1>
+        <p>Obtenez des fichiers de configuration VPN gratuits pour protéger votre vie privée en ligne.</p>
+        <a href="downloads.html" class="cta-button">Télécharger maintenant</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 VPN Gratuits. Tous droits réservés.</p>
+    </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Téléchargement des fichiers VPN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="downloads.html">Téléchargements</a></li>
+                <li><a href="guide.html">Guide & FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="downloads">
+        <h2>Fichiers de Configuration VPN Gratuits</h2>
+        <ul>
+            <li><a href="files/vpnfile1.ovpn" download>Télécharger VPN 1</a></li>
+            <li><a href="files/vpnfile2.ovpn" download>Télécharger VPN 2</a></li>
+            <li><a href="files/vpnfile3.ovpn" download>Télécharger VPN 3</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 VPN Gratuits. Tous droits réservés.</p>
+    </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide et FAQ VPN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="downloads.html">Téléchargements</a></li>
+                <li><a href="guide.html">Guide & FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="guide">
+        <h2>Guide d'installation</h2>
+        <p>Suivez ces étapes pour configurer votre VPN gratuitement.</p>
+        <ul>
+            <li>1. Téléchargez un fichier de configuration depuis la page Téléchargements.</li>
+            <li>2. Installez un client OpenVPN (ou tout autre client compatible avec le fichier).</li>
+            <li>3. Importez le fichier de configuration dans le client VPN et connectez-vous.</li>
+        </ul>
+
+        <h3>FAQ</h3>
+        <p><strong>Q: Comment utiliser ces fichiers VPN ?</strong></p>
+        <p>R: Ces fichiers sont compatibles avec des clients VPN comme OpenVPN. Vous devez les importer dans votre client pour vous connecter.</p>
+
+        <p><strong>Q: Ces VPN sont-ils vraiment gratuits ?</strong></p>
+        <p>R: Oui, tous les fichiers proposés ici sont gratuits. Assurez-vous d'utiliser un service VPN fiable et sécurisé.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 VPN Gratuits. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    background-color: #28a745;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.cta-button {
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.downloads ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+.downloads ul li {
+    margin: 10px 0;
+}
+
+.downloads ul li a {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
